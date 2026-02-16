@@ -1,2 +1,2 @@
 # Ctfs
-a repo for CTFs lol what do u expect more ?  
+a repo for CTFs lol what'd u expect more ?  
