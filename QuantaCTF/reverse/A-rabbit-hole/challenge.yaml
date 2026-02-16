@@ -1,0 +1,17 @@
+name : "A rabbit hole"
+author : "Shellmates"
+author_link : "https://github.com/Shellmates"
+
+category : "reversing"
+difficulty : "medium"
+
+description : | 
+  > you can find rabbit holes everywhere but this is special and only for the strong hearts
+
+flags : 
+  - shellmates{ONlY_Th3_Brav3_Can_G0_Thi$_far}
+
+files :
+  - /challenge/challenge
+  - /challenge/output.enc
+
